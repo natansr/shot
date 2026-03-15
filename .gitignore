@@ -1,0 +1,6 @@
+build/
+highscores.txt
+.DS_Store
+*.o
+*.out
+*.exe
